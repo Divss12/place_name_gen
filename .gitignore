@@ -1,0 +1,20 @@
+# Raw GeoNames data (too large to commit)
+archive/
+
+# Generated data assets (regenerate with data-pipeline/preprocess.py)
+web/public/data/
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Misc
+.DS_Store
+*.pem
